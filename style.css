@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* FONDO DE RAYOS COMO LA IMAGEN */
+  background:
+    radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 70%),
+    repeating-conic-gradient(#8ed629 0% 3%, #7cc420 3% 6%);
+  font-family: "Arial Black", sans-serif;
+  overflow: hidden;
+}
+
+.card {
+  background: #4a69ff; /* Azul intenso */
+  padding: 40px;
+  border-radius: 30px;
+  border: 10px solid #ffd700; /* Borde amarillo grueso */
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  width: 450px;
+  position: relative;
+  color: white;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-top: 0;
+  text-shadow: 3px 3px 0px #2a3eb1;
+}
+
+.controles {
+  font-size: 1.2rem;
+  margin: 10px 0;
+}
+input {
+  padding: 5px;
+  border-radius: 5px;
+  border: none;
+  width: 80px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Área de visualización */
+.display-area {
+  position: relative;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0;
+}
+
+#pantalla {
+  font-size: 10rem;
+  color: #4df34d; /* Verde neón */
+  text-shadow: 6px 6px 0px #1e4d1e;
+  z-index: 1;
+}
+
+#trofeo {
+  position: absolute;
+  left: 10px;
+  font-size: 8rem;
+  z-index: 2;
+  display: none; /* Se activa con el 5to clic */
+  filter: drop-shadow(5px 5px 10px rgba(0, 0, 0, 0.5));
+}
+
+button {
+  background: #a040ff; /* Morado brillante */
+  color: white;
+  border: none;
+  padding: 15px 60px;
+  font-size: 2rem;
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow: 0 8px 0 #6a20b0;
+  transition: 0.1s;
+}
+
+button:active {
+  transform: translateY(4px);
+  box-shadow: 0 4px 0 #6a20b0;
+}
+
+/* Mensaje flotante */
+.toast {
+  position: absolute;
+  bottom: -90px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  color: #333;
+  padding: 15px;
+  border-radius: 15px;
+  font-size: 1rem;
+  width: 280px;
+  display: none;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Animación */
+.pop {
+  animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+@keyframes popIn {
+  0% {
+    transform: scale(0);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
